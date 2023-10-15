@@ -1,6 +1,8 @@
 # Import the pandas library as pd for data manipulation
 import pandas as pd
 
+import utils.transport
+import utils.session
 # Read a CSV file named "Mobile phone price.csv" into a DataFrame named 'phone_csv_missing'
 phone_csv_missing = pd.read_csv('Mobile phone price.csv')
 
